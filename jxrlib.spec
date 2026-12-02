@@ -13,14 +13,14 @@
 
 Name:           jxrlib
 Version:        1.4.1
-Release:        2
+Release:        3
 Summary:        Open source implementation of jpegxr
 Group:          System/Libraries
 
 # See JPEGXR_DPK_Spec_1.0.doc. Upstream request for plain text license file at
 # https://jxrlib.codeplex.com/workitem/13
 License:        BSD
-URL:            https://jxrlib.codeplex.com/
+URL:            https://github.com/mircomir/jxrlib
 #Source0:        http://jxrlib.codeplex.com/downloads/get/685249#/jxrlib_%(echo %{version} | tr . _).tar.gz
 # Maintained fork
 Source0:	https://github.com/mircomir/jxrlib/archive/refs/tags/%{version}.tar.gz
